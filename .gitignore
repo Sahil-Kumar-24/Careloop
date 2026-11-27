@@ -1,0 +1,50 @@
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+build/
+frontend/build/
+.npm
+*.log
+
+# Python Virtual Environments & Caches
+env/
+venv/
+backend/env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment Variables & Secrets (NEVER track)
+.careloop-local/
+.env
+backend/.env
+frontend/.env
+*.env.local
+*.env.*.local
+serviceAccountKey.json
+device/esp32_careloop/device_secrets.h
+
+# Local Vector Databases & Chroma Caches
+chroma/
+backend/chroma/
+chroma_db/
+*.sqlite3
+data/
+
+
+# Operating System & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Backups & Archives
+*.zip
+*.tar.gz
+*.bak
+
+# Temporary scratch scripts
+scratch/
+careloop_care_guide_upgrade_plan.md
+
